@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# PyTorch & YOLO artifacts / models
+*.pt
+*.pth
+runs/
+weights/
+
+# Data and large artifacts
+data/
+datasets/
+*.fit
+*.fits
+*.FIT
+*.FITS
+*.lbl
+*.LBL
+*.csv
+*.tar.gz
+*.zip
+
+# IDE & OS files
+.DS_Store
+.idea/
+.vscode/
