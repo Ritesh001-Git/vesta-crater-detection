@@ -43,7 +43,7 @@ Given a directory of grayscale asteroid surface tiles (or a single image), the p
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Ritesh001-Git/vesta-crater-detection.git
    cd <your-repo-folder>
    ```
 
