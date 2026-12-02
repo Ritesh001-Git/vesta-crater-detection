@@ -1,0 +1,30 @@
+# Core Deep Learning
+torch
+torchvision
+ultralytics
+
+# Planetary Data System (PDS) & Astronomy Parsing
+astropy
+pvl
+
+# Computer Vision & Image Processing
+opencv-python
+Pillow
+scikit-image
+
+# Scientific Computing & Data Analysis
+numpy
+pandas
+scipy
+shapely
+rasterio
+geopandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Web Scraping & Utilities
+requests
+beautifulsoup4
+tqdm
